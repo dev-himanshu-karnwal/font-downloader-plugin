@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Local Font Test</title>
+    <style>
+        /* 
+        STEPS TO TEST:
+        1. Place your font file (e.g., "my-font.ttf") in the same directory as this index.html file.
+        2. Update the 'src' URL in the @font-face rule below to match your filename.
+        3. Open this index.html file in any modern web browser.
+        4. If the first line looks different from the second line, the font loaded successfully.
+        */
+
+        @font-face {
+            font-family: 'TestFont';
+            /* Replace 'your-font-file.ttf' with your actual filename */
+            src: url('uxum_medium-s.p.eaccdac3 (1).woff2') format('woff2');
+            font-weight: normal;
+            font-style: normal;
+        }
+
+        .custom-font {
+            font-family: 'TestFont', serif;
+            font-size: 3rem;
+            margin-bottom: 20px;
+        }
+
+        .system-font {
+            font-family: serif;
+            font-size: 1.5rem;
+            color: #666;
+        }
+
+        body {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            margin: 0;
+            background-color: #f0f0f0;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="custom-font">Testing Local Font: ABCabc123</div>
+    <div class="system-font">System Fallback (Serif) for Comparison</div>
+</body>
+
+</html>
